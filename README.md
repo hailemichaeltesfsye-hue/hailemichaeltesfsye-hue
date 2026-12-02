@@ -1,7 +1,7 @@
 <!-- Header Section: Typing Animation & Profile Badges -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Hailemichael+Tesfaye+Mekuria;Agentic+AI+%26+Full-Stack+Developer;Building+Multi-Agent+Systems+%26+Web+Apps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Hailemichael+Tesfaye+Mekuria;Agentic+AI+%26+Full-Stack+Engineer;Building+Multi-Agent+Systems+%26+Web+Apps" alt="Typing SVG" />
   </a>
 </p>
 
