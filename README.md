@@ -1,7 +1,7 @@
 <!-- Header Section: Typing Animation & Profile Badges -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Hailemichael+Tesfaye+Mekuria;+%26Full-Stack + &Agentic+AI+Engineer;Building+Multi-Agent+Systems+%26+Web+Apps" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Hailemichael+Tesfaye+Mekuria;Full-Stack+%26+Agentic+AI+Engineer;Building+Multi-Agent+Systems+%26+Web+Apps" alt="Typing SVG" />
   </a>
 </p>
 
@@ -9,7 +9,7 @@
   <a href="https://hailemichael-portfolio-psi.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/🌐_Visit_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Badge"/>
   </a>
-  <a href="https://drive.google.com/file/d/15xTSDv8rZOtgteEnrsfQK1T5HQawSahL/view?usp=sharing" target="_blank">
+  <a href="PASTE_YOUR_CV_GOOGLE_DRIVE_LINK_HERE" target="_blank">
     <img src="https://img.shields.io/badge/📄_View_CV-FF4F00?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV Badge"/>
   </a>
   <a href="https://www.linkedin.com/in/hailemichael-tesfaye-2b7114401/" target="_blank">
@@ -31,4 +31,3 @@
 </p>
 
 ---
-
